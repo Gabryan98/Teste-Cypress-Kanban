@@ -1,0 +1,15 @@
+{
+  "name": "kanban-cypress-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Testes E2E do Kanban (https://kanban-dusky-five.vercel.app/) com Cypress + Page Objects",
+  "scripts": {
+    "test": "cypress run",
+    "cy:open": "cypress open",
+    "cy:run": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^13.13.1",
+    "@4tw/cypress-drag-drop": "^2.3.0"
+  }
+}
